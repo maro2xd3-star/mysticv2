@@ -1,0 +1,9 @@
+# 📜 ملف إعداد البلوجن (plugin.yml)
+# يحتوي على المعلومات الأساسية مثل الاسم والإصدار والمسار الرئيسي للكود
+
+name: MysticDeath
+version: 1.0
+main: com.marawan.mysticdeath.MysticDeath
+api-version: 1.21
+author: Marawan
+description: Plugin يظهر رسالة عند موت اللاعب

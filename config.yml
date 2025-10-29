@@ -1,0 +1,5 @@
+# ⚙️ إعدادات MysticDeath
+# غير هنا الرساله يحمار
+# استخدم %player% لوضع اسم اللاعب في الرسالة
+
+death-message: "%player% Is Rip"
